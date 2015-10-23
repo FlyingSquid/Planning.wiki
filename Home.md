@@ -17,3 +17,4 @@ Links
 - https://www.usenix.org/conference/lisa12/rolling-d2o-choosing-open-source-http-proxy-server
 - https://www.usenix.org/conference/lisa11/apache-traffic-server-more-just-proxy
 - http://trafficserver.readthedocs.org/en/latest/getting-started.en.html
+- http://trafficserver.readthedocs.org/en/latest/arch/cache/cache-data-structures.en.html
