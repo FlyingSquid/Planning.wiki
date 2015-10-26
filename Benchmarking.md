@@ -1,5 +1,7 @@
 ## Benchmarking
 
+Initial benchmarking with the following code:
+
 ### Text
 
 | URI | No caching| ATS caching |
