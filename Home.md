@@ -1,9 +1,9 @@
 Things we need to do
 -----------------------
 
-- Set up `Emulab`: Comp150 Organization
-- Squid Documentation
-- Squid Control Flow
+- Figure out `Emulab`, maybe `EC2`.
+- Benchmark static content retrieval
+- Presentation
 
 Documents
 ---------
