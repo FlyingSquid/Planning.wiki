@@ -6,19 +6,19 @@ Total request time averaged over 20 trials. Tests run from `tuftswireless`. For 
 
 | URI | Size (bytes) | Direct (s) | Proxy + no caching (s) | ATS default caching (s) |
 |-----|------|--------|------------|-------------|
-| http://www.lix.polytechnique.fr/Labo/Dale.Miller/ | 8671 | 0.276 |  |  |
+| http://www.lix.polytechnique.fr/Labo/Dale.Miller/ | 8671 | 0.276 | 0.267 |  |
 
 
 ### PDF
 
 | URI | Size (bytes) | Direct (s) | Proxy + no caching (s) | ATS default caching (s) |
 |-----|------|--------|------------|-------------|
-| http://www.philosophy.ox.ac.uk/__data/assets/pdf_file/0016/37330/OxPhil_2014_E11.pdf | 8388965 | 9.012 |  |  |
-| http://english.byu.edu/facultysyllabi/KLawrence/ONANIA.pdf | 239898 | 1.374 |  |  |
+| http://www.philosophy.ox.ac.uk/__data/assets/pdf_file/0016/37330/OxPhil_2014_E11.pdf | 8388965 | 9.012 | 3.320 |  |
+| http://english.byu.edu/facultysyllabi/KLawrence/ONANIA.pdf | 239898 | 1.374 | 0.326 |  |
 
 ### Images
 
 | URI | Size (bytes) | Direct (s) | Proxy + no caching (s) | ATS default caching (s) |
 |-----|------|--------|------------|-------------|
-| http://i.imgur.com/A2FUg9g.png | 300045 | 0.329 |  |  |
-| http://ilovefreepizza.com/ming.jpg | 201917 | 0.425 |  |  | 
+| http://i.imgur.com/A2FUg9g.png | 300045 | 0.329 | 0.320 |  |
+| http://ilovefreepizza.com/ming.jpg | 201917 | 0.425 | 0.412 |  | 
