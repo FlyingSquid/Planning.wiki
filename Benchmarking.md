@@ -1,24 +1,24 @@
 ## Benchmarking
 
-Initial benchmarking with the following code:
+Total request time averaged over 20 trials. Tests run from `tuftswireless`. For proxy trials, one micro AWS EC2 instance with ATS installed as a forward proxy and all default disk/RAM cache sizes and other settings. Timing was done using `cURL` built in timing capabilities.
 
 ### Text
 
-| URI | homework.cs.tufts.edu | No caching | ATS caching |
-|------|---------|----------------------|-------------|
-| http://www.lix.polytechnique.fr/Labo/Dale.Miller/ |0.004u 0.001s 0:00.17 |     |     |
+| URI | Size (bytes) | Direct (s) | Proxy + no caching (s) | ATS default caching (s) |
+|-----|------|--------|------------|-------------|
+| http://www.lix.polytechnique.fr/Labo/Dale.Miller/ | 8671 | 0.276 |  |  |
 
 
 ### PDF
 
-| URI | homework.cs.tufts.edu | No caching | ATS caching |
-|------|-------------|----------------------|-------------|
-|http://www.philosophy.ox.ac.uk/__data/assets/pdf_file/0016/37330/OxPhil_2014_E11.pdf | 0.006u 0.028s 0:02.96 | | |
-|http://english.byu.edu/facultysyllabi/KLawrence/ONANIA.pdf | 0.000u 0.009s 0:00.53 |    |    |
+| URI | Size (bytes) | Direct (s) | Proxy + no caching (s) | ATS default caching (s) |
+|-----|------|--------|------------|-------------|
+| http://www.philosophy.ox.ac.uk/__data/assets/pdf_file/0016/37330/OxPhil_2014_E11.pdf | 8388965 | 9.012 |  |  |
+| http://english.byu.edu/facultysyllabi/KLawrence/ONANIA.pdf | 239898 | 1.374 |  |  |
 
 ### Images
 
-| URI | homework.cs.tufts.edu | No caching | ATS caching |
-|------|---------|----------------------|-------------|
-| http://i.imgur.com/A2FUg9g.png | 0.002u 0.004s 0:00.08 |  |  |
-| http://ilovefreepizza.com/ming.jpg | 0.000u 0.006s 0:00.16 |  |  | 
+| URI | Size (bytes) | Direct (s) | Proxy + no caching (s) | ATS default caching (s) |
+|-----|------|--------|------------|-------------|
+| http://i.imgur.com/A2FUg9g.png | 300045 | 0.329 |  |  |
+| http://ilovefreepizza.com/ming.jpg | 201917 | 0.425 |  |  | 
