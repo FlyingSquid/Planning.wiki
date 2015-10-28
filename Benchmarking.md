@@ -4,21 +4,21 @@ Total request time averaged over 20 trials. Tests run from `tuftswireless`. For 
 
 ### Text
 
-| URI | Size (bytes) | Direct (s) | Proxy + no caching (s) | ATS default caching (s) |
+| URI | Size (bytes) | Direct (s) | Proxy + no disk caching (s) | ATS default caching (s) |
 |-----|------|--------|------------|-------------|
-| http://www.lix.polytechnique.fr/Labo/Dale.Miller/ | 8671 | 0.276 | 0.267 |  |
+| http://www.lix.polytechnique.fr/Labo/Dale.Miller/ | 8671 | 0.276 | 0.267 | 0.258 |
 
 
 ### PDF
 
-| URI | Size (bytes) | Direct (s) | Proxy + no caching (s) | ATS default caching (s) |
+| URI | Size (bytes) | Direct (s) | Proxy + no disk caching (s) | ATS default caching (s) |
 |-----|------|--------|------------|-------------|
-| http://www.philosophy.ox.ac.uk/__data/assets/pdf_file/0016/37330/OxPhil_2014_E11.pdf | 8388965 | 9.012 | 3.320 |  |
-| http://english.byu.edu/facultysyllabi/KLawrence/ONANIA.pdf | 239898 | 1.374 | 0.326 |  |
+| http://www.philosophy.ox.ac.uk/__data/assets/pdf_file/0016/37330/OxPhil_2014_E11.pdf | 8388965 | 9.012 | 3.320 | 3.895 |
+| http://english.byu.edu/facultysyllabi/KLawrence/ONANIA.pdf | 239898 | 1.374 | 0.326 | 0.409 |
 
 ### Images
 
-| URI | Size (bytes) | Direct (s) | Proxy + no caching (s) | ATS default caching (s) |
+| URI | Size (bytes) | Direct (s) | Proxy + no disk caching (s) | ATS default caching (s) |
 |-----|------|--------|------------|-------------|
-| http://i.imgur.com/A2FUg9g.png | 300045 | 0.329 | 0.320 |  |
-| http://ilovefreepizza.com/ming.jpg | 201917 | 0.425 | 0.412 |  | 
+| http://i.imgur.com/A2FUg9g.png | 300045 | 0.329 | 0.320 | 0.583 |
+| http://ilovefreepizza.com/ming.jpg | 201917 | 0.425 | 0.412 | 0.628 | 
