@@ -32,7 +32,7 @@ Total request time averaged over 20 trials. Tests run from `tuftswireless`. For 
 
 | URI | Size (bytes) | Direct (s) | Proxy + no disk caching (s) | ATS default caching (s) |
 |-----|------|--------|------------|-------------|
-| http://www.lix.polytechnique.fr/Labo/Dale.Miller/ | 8671 | 0.309 |  |  |
+| http://www.lix.polytechnique.fr/Labo/Dale.Miller/ | 8671 | 0.309 |  | 0.281 |
 
 
 ### PDF
