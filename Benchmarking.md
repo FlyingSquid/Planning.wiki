@@ -46,5 +46,5 @@ Total request time averaged over 20 trials. Tests run from `tuftswireless`. For 
 
 | URI | Size (bytes) | Direct (s) | Proxy + no disk caching (s) | ATS default caching (s) |
 |-----|------|--------|------------|-------------|
-| http://i.imgur.com/A2FUg9g.png | 300045 | 0.147 |  | 0.014 |
-| http://ilovefreepizza.com/ming.jpg | 201917 | 0.197 |  | 0.035 | 
+| http://i.imgur.com/A2FUg9g.png | 300045 | 0.147 | 0.099 | 0.014 |
+| http://ilovefreepizza.com/ming.jpg | 201917 | 0.197 | 0.161 | 0.035 | 
