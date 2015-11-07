@@ -6,6 +6,13 @@
 |[ATS Manual](https://trafficserver.readthedocs.org/en/latest/)| [Thoughts on ATS Cache Architecture](#ATSCache) | ?? |
 | [Emulab Tutorial](https://wiki.emulab.net/wiki/Tutorial)| [Quick Intro](#emulab)| ?? |
 
+## To be documented
+
+- [Choosing an open source proxy](https://www.usenix.org/conference/lisa12/rolling-d2o-choosing-open-source-http-proxy-server)
+- [Good stuff about ATS](https://www.usenix.org/conference/lisa11/apache-traffic-server-more-just-proxy)
+- [Getting started with ATS](http://trafficserver.readthedocs.org/en/latest/getting-started.en.html)
+- [More on ATS caches](http://trafficserver.readthedocs.org/en/latest/arch/cache/cache-data-structures.en.html)
+
 --------------------------------------------------------------------------
 
 
