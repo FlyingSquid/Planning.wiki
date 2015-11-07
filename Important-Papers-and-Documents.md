@@ -1,11 +1,11 @@
-#Important Papers
+#Important Papers and Documents
 
 | Paper | Writeup| Author |
 |-------|---------|--------|
-|[Google Flywheel](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43447.pdf)| [Quick summary](#Flywheel) | Siddhartha Prasad
+|[Google Flywheel](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43447.pdf)|[Quick summary](#Flywheel) | Siddhartha Prasad|
+|[ATS Manual](https://trafficserver.readthedocs.org/en/latest/)| [Thoughts on ATS Cache Architecture](#ATSCache) | ?? |
 
 --------------------------------------------------------------------------
-
 
 
 ## Flywheel: Google's Data Compression Proxy for the Mobile Web <a name="Flywheel"> </a>
@@ -18,7 +18,7 @@ servers and client browsers.
 integrated into Chrome for Android and iOS that compresses
 proxied web content.
 - It seems like a lot of the gain is due to the tests being run by **Google**.
-When you have server and browser infrastructure that can cooperate, and youhave resources
+When you have server and browser infrastructure that can cooperate, and you have resources
 enough to actually change the web, Flywheel can compress at ~50%.
 - Uses `SDPY` and `WebIP` compression formats.
 
@@ -63,3 +63,5 @@ Towards a SPDY’ier Mobile Web?
 CoNEXT ’13.`
 
 -----------------------------------------------------------------------------------
+
+## Thoughts on the ATS Cache Architecture<a name="ATSCache"> </a>
