@@ -39,8 +39,8 @@ Total request time averaged over 20 trials. Tests run from `tuftswireless`. For 
 
 | URI | Size (bytes) | Direct (s) | Proxy + no disk caching (s) | ATS default caching (s) |
 |-----|------|--------|------------|-------------|
-| http://www.philosophy.ox.ac.uk/__data/assets/pdf_file/0016/37330/OxPhil_2014_E11.pdf | 8388965 |  |  |  |
-| http://english.byu.edu/facultysyllabi/KLawrence/ONANIA.pdf | 239898 |  |  |  |
+| http://www.philosophy.ox.ac.uk/__data/assets/pdf_file/0016/37330/OxPhil_2014_E11.pdf | 8388965 | 5.062 |  |  |
+| http://english.byu.edu/facultysyllabi/KLawrence/ONANIA.pdf | 239898 | 0.184 |  |  |
 
 ### Images
 
