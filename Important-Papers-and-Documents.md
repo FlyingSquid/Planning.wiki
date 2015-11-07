@@ -1,9 +1,10 @@
 #Important Papers and Documents
 
-| Paper | Writeup| Author |
+| Paper | Writeup(s)| Author |
 |-------|---------|--------|
 |[Google Flywheel](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43447.pdf)|[Quick summary](#Flywheel) | Siddhartha Prasad|
 |[ATS Manual](https://trafficserver.readthedocs.org/en/latest/)| [Thoughts on ATS Cache Architecture](#ATSCache) | ?? |
+| [Emulab Tutorial](https://wiki.emulab.net/wiki/Tutorial)| [Quick Intro](#emulab)| ?? |
 
 --------------------------------------------------------------------------
 
@@ -65,3 +66,11 @@ CoNEXT ’13.`
 -----------------------------------------------------------------------------------
 
 ## Thoughts on the ATS Cache Architecture<a name="ATSCache"> </a>
+
+**Would be great to get Sunjay's insights here**
+
+------------------------------------------------------------------------------------
+
+## Quick Intro <a name="emulab"> </a>
+
+**Would be great to get Jim's insights here**
