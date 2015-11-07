@@ -1,15 +1,16 @@
+#Important Papers
+
 | Paper | Writeup| Author |
 |-------|---------|--------|
 |[Google Flywheel](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43447.pdf)| [Quick summary](#Flywheel) | Siddhartha Prasad
 
+--------------------------------------------------------------------------
 
 
 
-# Flywheel: Google's Data Compression Proxy for the Mobile Web <a name="Flywheel"> </a>
+## Flywheel: Google's Data Compression Proxy for the Mobile Web <a name="Flywheel"> </a>
 
-
-
-##Quick thoughts
+###Quick thoughts
 
 - Flywheel is an HTTP proxy service that compresses responses in-flight between
 servers and client browsers.
@@ -22,14 +23,14 @@ enough to actually change the web, Flywheel can compress at ~50%.
 - Uses `SDPY` and `WebIP` compression formats.
 
 
-## Their Motivation
+### Their Motivation
 
 1. Mobile Interne usage is large and is growing rapidly
 2. Emerging markets are a big deal, but growth is hampered by cost of data, etc
 3. The internet adopts new technologies slowly
 
 
-## Implementation and Design details
+### Implementation and Design details
 
 - Given the sensitivity of data, Flywheel is an opt-in service.
 - For similar reason `HTTP` only. No `HTTPS`. Complies with standards, maintains transparency.
@@ -40,14 +41,14 @@ enough to actually change the web, Flywheel can compress at ~50%.
 - Server side: Data reduction, decision to compress the response based on content type.
 - **NEED TO LOOK AT**: Pre-connect and pre-fetch
 
-## Caching
+### Caching
 
 	"Flywheel acts as a customized HTTP cache"
 
 - This is not easily summarized. See section `3.3.4` of the paper.
 
 
-## Papers that relate to some big ideas here
+### Papers that relate to some big ideas here
 
 - Proxies as caching mechanisms for HTTP: `C.-H. Chi, J. Deng, and Y.-H. Lim. Compression
 Proxy Server: Design and Implementation. USITS
@@ -60,3 +61,5 @@ in the Wide Area. WWW ’04.`
 - SPDY and Mobile: `J. Erman, V. Gopalakrishnan, R. Jana, and K. Ramakrishnan.
 Towards a SPDY’ier Mobile Web?
 CoNEXT ’13.`
+
+-----------------------------------------------------------------------------------
