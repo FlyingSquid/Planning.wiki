@@ -1,0 +1,62 @@
+| Paper | Writeup| Author |
+|-------|---------|--------|
+|[Google Flywheel](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43447.pdf)| [Quick summary](#Flywheel) | Siddhartha Prasad
+
+
+
+
+# Flywheel: Google's Data Compression Proxy for the Mobile Web <a name="Flywheel"> </a>
+
+
+
+##Quick thoughts
+
+- Flywheel is an HTTP proxy service that compresses responses in-flight between
+servers and client browsers.
+- This paper describes Flywheel, a proxy service
+integrated into Chrome for Android and iOS that compresses
+proxied web content.
+- It seems like a lot of the gain is due to the tests being run by **Google**.
+When you have server and browser infrastructure that can cooperate, and youhave resources
+enough to actually change the web, Flywheel can compress at ~50%.
+- Uses `SDPY` and `WebIP` compression formats.
+
+
+## Their Motivation
+
+1. Mobile Interne usage is large and is growing rapidly
+2. Emerging markets are a big deal, but growth is hampered by cost of data, etc
+3. The internet adopts new technologies slowly
+
+
+## Implementation and Design details
+
+- Given the sensitivity of data, Flywheel is an opt-in service.
+- For similar reason `HTTP` only. No `HTTPS`. Complies with standards, maintains transparency.
+- Uses `SDPY` compression.
+- **Interesting**: Proxy bypass allows for 'normal' access when content is inaccessible to the proxy (for example, behind a firewall)
+- Can *fall-back* to unencrypted `HTTP`.
+- Server side: Multiplexed fetching where the fetch service is distinct from the proxy
+- Server side: Data reduction, decision to compress the response based on content type.
+- **NEED TO LOOK AT**: Pre-connect and pre-fetch
+
+## Caching
+
+	"Flywheel acts as a customized HTTP cache"
+
+- This is not easily summarized. See section `3.3.4` of the paper.
+
+
+## Papers that relate to some big ideas here
+
+- Proxies as caching mechanisms for HTTP: `C.-H. Chi, J. Deng, and Y.-H. Lim. Compression
+Proxy Server: Design and Implementation. USITS
+’99.`
+
+- Prefetching: ` C. Bouras, A. Konidaris, and D. Kostoulas. Predictive
+Prefetching on the Web and its Potential Impact
+in the Wide Area. WWW ’04.`
+
+- SPDY and Mobile: `J. Erman, V. Gopalakrishnan, R. Jana, and K. Ramakrishnan.
+Towards a SPDY’ier Mobile Web?
+CoNEXT ’13.`
