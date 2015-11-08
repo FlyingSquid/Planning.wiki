@@ -4,7 +4,7 @@
 |-------|---------|--------|
 |[Google Flywheel](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43447.pdf)|[Quick summary](#Flywheel) | Siddhartha Prasad|
 |[ATS Manual](https://trafficserver.readthedocs.org/en/latest/)| [Thoughts on ATS Cache Architecture](#ATSCache) | ?? |
-| [Emulab Tutorial](https://wiki.emulab.net/wiki/Tutorial)| [Quick Intro](#emulab)| ?? |
+| [Emulab Tutorial](https://wiki.emulab.net/wiki/Tutorial)| [Quick Intro](#emulab)| Jim Mao |
 
 ## To be documented
 
