@@ -14,7 +14,7 @@
 
 [[3] Getting started with ATS](https://trafficserver.readthedocs.org/en/stable/getting-started.en.html)
 
-[[4] More on ATS caches](http://trafficserver.readthedocs.org/en/latest/arch/cache/cache-data-structures.en.html)
+[[4] More on ATS caches](https://trafficserver.readthedocs.org/en/stable/arch/cache/cache-data-structures.en.html)
 
 --------------------------------------------------------------------------
 
