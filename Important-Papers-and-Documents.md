@@ -10,7 +10,7 @@
 
 [1] [Rolling the D2O: Choosing an Open Source HTTP Proxy Server] (https://www.usenix.org/conference/lisa12/rolling-d2o-choosing-open-source-http-proxy-server) `L. Hedstrom. Rolling the D2O: Choosing an Open Source HTTP Proxy Server. In Proceedings of the 26th USENIX Large Installation System Administration Conference (LISA). USENIX Association San Diego, CA, USA, 2012.`
 
-[[2] L. Hedstrom. Apache Traffic Server: More Than Just a Proxy. In Proceedings of the 25th USENIX Large Installation System Administration Conference (LISA). USENIX Association Boston, MA, USA, 2011.](https://www.usenix.org/conference/lisa11/apache-traffic-server-more-just-proxy)
+[2] [Apache Traffic Server: More Than Just a Proxy] (https://www.usenix.org/conference/lisa11/apache-traffic-server-more-just-proxy) `L. Hedstrom. Apache Traffic Server: More Than Just a Proxy. In Proceedings of the 25th USENIX Large Installation System Administration Conference (LISA). USENIX Association Boston, MA, USA, 2011.`
 
 [[3] Getting started with ATS](https://trafficserver.readthedocs.org/en/stable/getting-started.en.html)
 
