@@ -36,7 +36,7 @@ enough to actually change the web, Flywheel can compress at ~50%.
 
 ### Their Motivation
 
-1. Mobile Interne usage is large and is growing rapidly
+1. Mobile Internet usage is large and is growing rapidly
 2. Emerging markets are a big deal, but growth is hampered by cost of data, etc
 3. The internet adopts new technologies slowly
 
