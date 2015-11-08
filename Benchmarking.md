@@ -1,6 +1,6 @@
 ## Benchmarking (AWS EC2)
 
-Total request time averaged over 20 trials. Tests run from `tuftswireless`. For proxy trials, one micro AWS EC2 instance running `Ubunty 14.04` with ATS installed as a forward proxy and all default disk/RAM cache sizes and other settings. Timing was done using `cURL` built in timing capabilities.
+Total request time averaged over 20 trials. Tests run from `tuftswireless`. For proxy trials, one micro AWS EC2 instance running `Ubuntu 14.04` with ATS installed as a forward proxy and all default disk/RAM cache sizes and other settings. Timing was done using `cURL` built in timing capabilities.
 
 ### Text
 
