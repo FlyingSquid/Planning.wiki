@@ -12,7 +12,7 @@
 
 [[2] L. Hedstrom. Apache Traffic Server: More Than Just a Proxy. In Proceedings of the 25th USENIX Large Installation System Administration Conference (LISA). USENIX Association Boston, MA, USA, 2011.](https://www.usenix.org/conference/lisa11/apache-traffic-server-more-just-proxy)
 
-[[3] Getting started with ATS](http://trafficserver.readthedocs.org/en/latest/getting-started.en.html)
+[[3] Getting started with ATS](https://trafficserver.readthedocs.org/en/stable/getting-started.en.html)
 
 [[4] More on ATS caches](http://trafficserver.readthedocs.org/en/latest/arch/cache/cache-data-structures.en.html)
 
