@@ -1,4 +1,4 @@
-## Benchmarking (AWS EC2)
+## AWS EC2
 
 Total request time averaged over 20 trials. Tests run from `tuftswireless`. For proxy trials, one micro AWS EC2 instance running `Ubuntu 14.04` with ATS installed as a forward proxy and all default disk/RAM cache sizes and other settings. Timing was done using `cURL` built in timing capabilities.
 
@@ -23,10 +23,13 @@ Total request time averaged over 20 trials. Tests run from `tuftswireless`. For 
 | http://i.imgur.com/A2FUg9g.png | 300045 | 0.329 | 0.320 | 0.583 |
 | http://ilovefreepizza.com/ming.jpg | 201917 | 0.425 | 0.412 | 0.628 | 
 
+----------------------------------------------------------------------------------------------------------------
+## Emulab
 
-## Benchmarking (Emulab)
-
-Total request time averaged over 20 trials. Tests run from `tuftswireless`. For proxy trials, one Emulab node running `Ubuntu 14.04` with ATS installed as a forward proxy and all default disk/RAM cache sizes and other settings. Timing was done on another Emulab node using `cURL` built in timing capabilities. The nodes are emulated on physical machines owned by Emulab and connected by an emulated local area network (LAN).
+- Total request time averaged over 20 trials. Tests run from `tuftswireless`. 
+- For proxy trials, one Emulab node running `Ubuntu 14.04` with ATS installed as a forward proxy. Default disk/RAM cache sizes and other settings.
+- Timing was done on another Emulab node using `cURL`s built in timing capabilities.
+- The nodes are emulated on physical machines owned by Emulab and connected by an emulated local area network (LAN).
 
 ### Text
 
