@@ -83,4 +83,4 @@ CoNEXT ’13.`
 
 ## Quick Intro to Emulab <a name="emulab"> </a>
 
-Emulab is a network testbed that can emulate many different network topologies based on a given .ns (Network Simulator) file. Each node defined in the .ns file will be assigned a real physical machine in the Emulab testbed. The user can specify bandwidth, latency, loss, LAN speed, etc.
+Emulab is a network testbed that can emulate many different network topologies based on a given `.ns` (Network Simulator) file. Each node defined in the `.ns` file will be assigned a real physical machine in the Emulab testbed. The user can specify bandwidth, latency, loss, LAN speed, etc.
