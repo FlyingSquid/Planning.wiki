@@ -2,9 +2,9 @@
 
 | Paper | Writeup(s)| Author |
 |-------|---------|--------|
-|[Google Flywheel](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43447.pdf)|[Quick summary](#Flywheel) | Siddhartha Prasad|
+|[Google Flywheel](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43447.pdf)|[Quick summary](#Flywheel) | [Siddhartha Prasad](http://sidprasad.github.io/)|
 |[ATS Manual](https://trafficserver.readthedocs.org/en/latest/)| [Thoughts on ATS Cache Architecture](#ATSCache) | ?? |
-| [Emulab Tutorial](https://wiki.emulab.net/wiki/Tutorial)| [Quick Intro](#emulab)| Jim Mao |
+| [Emulab Tutorial](https://wiki.emulab.net/wiki/Tutorial)| [Quick Intro](#emulab)| [Jim Mao](http://jmao01.github.io/) |
 
 ## Documentation
 
