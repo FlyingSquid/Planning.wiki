@@ -26,7 +26,7 @@ Total request time averaged over 20 trials. Tests run from `tuftswireless`. For 
 
 ## Benchmarking (Emulab)
 
-Total request time averaged over 20 trials. Tests run from `tuftswireless`. For proxy trials, one Emulab node running `Ubuntu 14.04` with ATS installed as a forward proxy and all default disk/RAM cache sizes and other settings. Timing was done using `cURL` built in timing capabilities.
+Total request time averaged over 20 trials. Tests run from `tuftswireless`. For proxy trials, one Emulab node running `Ubuntu 14.04` with ATS installed as a forward proxy and all default disk/RAM cache sizes and other settings. Timing was done on another Emulab node using `cURL` built in timing capabilities. The nodes are emulated on physical machines owned by Emulab and connected by an emulated local area network (LAN).
 
 ### Text
 
