@@ -84,3 +84,5 @@ CoNEXT ’13.`
 ## Quick Intro to Emulab <a name="emulab"> </a>
 
 Emulab is a network testbed that can emulate many different network topologies based on a given `.ns` (Network Simulator) file. Each node defined in the `.ns` file will be assigned a real physical machine in the Emulab testbed. The user can specify bandwidth, latency, loss, LAN speed, etc.
+
+Once an Emulab machine is created, the user can SSH into the .emulab.net machine and run our ubuntuEC2_setup.sh script to set up ATS on the .emulab.net machine. The user can then cURL from this .emulab.net machine to another .emulab.net machine and use cURL's built-in timing functionalities to time the roundtrip.
