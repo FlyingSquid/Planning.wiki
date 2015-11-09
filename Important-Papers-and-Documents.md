@@ -79,6 +79,9 @@ CoNEXT ’13.`
 
 **Would be great to get Sunjay's insights here**
 
+- All objects identified by a globally unique cache key.
+- 
+
 ------------------------------------------------------------------------------------
 
 ## Quick Intro to Emulab <a name="emulab"> </a>
