@@ -83,6 +83,8 @@ CoNEXT ’13.`
 - Persistent storage is an undifferentiated collection of bytes that does not use the file system of the host operating system.
 - Storage is made up of cache spans. Each cache span is divided into cache stripes and each cache volume is a collection of those stripes.
 - Cache stripe content is tracked within a fixed size directory.
+
+
 ------------------------------------------------------------------------------------
 
 ## Quick Intro to Emulab <a name="emulab"> </a>
