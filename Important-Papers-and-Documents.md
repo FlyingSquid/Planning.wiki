@@ -82,10 +82,10 @@ CoNEXT ’13.`
 - All objects identified by a globally unique cache key. 
 - Persistent storage is an undifferentiated collection of bytes that does not use the file system of the host operating system.
 - Storage is made up of cache spans. Each cache span is divided into cache stripes and each cache volume is a collection of those stripes.
-- Cache stripe content is tracked within a fixed size directory.
+- Cache stripe content is tracked within a directory. Each directory has a fixed size of cache stripe size / average object size. Thus, increasing the average object size will decrease the number of objects that can fit into the cache.
 - Each stripe directory contains buckets of 4 entries, with the first entry zeroed and the last three entries put on the corresponding segment free list in the stripe header. These buckets are grouped into equal sized segments.
 - Cache IDs are computed from a cache key, which is the URI of the content. These cache IDs are then hashed to a bucket.
-
+- Cache stripe content is used as a circular buffer where new objects overwrite the least recently cached objects. 
 
 ------------------------------------------------------------------------------------
 
