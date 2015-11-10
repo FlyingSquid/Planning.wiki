@@ -80,6 +80,7 @@ CoNEXT ’13.`
 **Would be great to get Sunjay's insights here**
 
 - All objects identified by a globally unique cache key. 
+- Persistent storage is undifferentiated collection of bytes.
 
 ------------------------------------------------------------------------------------
 
