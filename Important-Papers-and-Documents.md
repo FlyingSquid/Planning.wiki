@@ -3,7 +3,7 @@
 | Paper | Writeup(s)| Author |
 |-------|---------|--------|
 |[Google Flywheel](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43447.pdf)|[Quick summary](#Flywheel) | [Siddhartha Prasad](http://sidprasad.github.io/)|
-|[ATS Manual](https://trafficserver.readthedocs.org/en/latest/)| [Thoughts on ATS Cache Architecture](#ATSCache) | ?? |
+|[ATS Manual](https://trafficserver.readthedocs.org/en/latest/)| [Thoughts on ATS Cache Architecture](#ATSCache) | [Jim Mao](http://jmao01.github.io/) |
 | [Emulab Tutorial](https://wiki.emulab.net/wiki/Tutorial)| [Quick Intro](#emulab)| [Jim Mao](http://jmao01.github.io/) |
 
 ## Documentation
@@ -80,8 +80,9 @@ CoNEXT ’13.`
 **Would be great to get Sunjay's insights here**
 
 - All objects identified by a globally unique cache key. 
-- Persistent storage is undifferentiated collection of bytes.
-
+- Persistent storage is an undifferentiated collection of bytes that does not use the file system of the host operating system.
+- Storage is made up of cache spans. Each cache span is divided into cache stripes and each cache volume is a collection of those stripes.
+- Cache stripe content is tracked within a fixed size directory.
 ------------------------------------------------------------------------------------
 
 ## Quick Intro to Emulab <a name="emulab"> </a>
