@@ -79,7 +79,7 @@ CoNEXT ’13.`
 
 **Would be great to get Sunjay's insights here**
 
-All objects identified by a globally unique cache key. 
+- All objects identified by a globally unique cache key. 
 
 ------------------------------------------------------------------------------------
 
