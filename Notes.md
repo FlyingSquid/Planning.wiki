@@ -5,3 +5,5 @@
   * line 2764
 * proxy/http/HttpSM.cc
   * setup_cache_write_transfer() line 5899
+* proxy/http/HttpSM.h
+  * `char *redirect_url;` line 272
